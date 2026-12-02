@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #333333;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  color: purple;
+}
+
+h2 {
+  color: #2e86c1;
+}
+
+p {
+  line-height: 1.6;
+}
+
+ul {
+  background-color: white;
+  padding: 20px 40px;
+  border-radius: 100px;
+}
