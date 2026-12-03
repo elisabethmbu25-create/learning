@@ -10,7 +10,6 @@ def home():
     cursor.execute("SELECT * FROM foods")
     rows = cursor.fetchall()
     conn.close()
-
     html = "<h1>My foods from the database</h1><ul>"
     for row in rows:
         html += f"<li>{row[1]}</li>"
